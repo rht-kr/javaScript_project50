@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+    margin: 0;
+}
+
+.bg {
+    background: url(https://media.istockphoto.com/id/1269645404/photo/construction-workers-finishing-rooftop-wall-on-the-apartment-building.jpg?s=612x612&w=0&k=20&c=3AHxiss80T2T94jqcPsfYX8uAHnaoMxzDL_LFEM8BvY=) no-repeat center/cover;
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    width: calc(100vw + 60px);
+    height: calc(100vw + 60px);
+    z-index: -1;
+    filter: blur(0px);
+}
+
+.loading-text {
+    font-size: 50px;
+    color: #fff;
+}
