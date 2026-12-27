@@ -1,4 +1,4 @@
-# JavaScript Project 50
+# JavaScript Project 8
 
 Collection of HTML, CSS & JavaScript mini-projects by Rohit Kumar.
 
