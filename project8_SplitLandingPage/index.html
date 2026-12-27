@@ -1,22 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Split Landing Page</title>
-</head>
-<body>
-    <div class="container">
-        <div class="Slit left">
-            <h1>Play Station 5</h1>
-            <a href="#" class="btn">Buy Now</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Split Landing Page — PlayStation 5 vs Xbox Series X</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css?v=2" />
+  </head>
+  <body>
+    <a class="back-pill" href="../">← Projects Hub</a>
+
+    <div class="container" id="container">
+      <!-- Left: PlayStation 5 -->
+      <section class="split left" id="split-left" aria-label="PlayStation 5">
+        <div class="bg-art" aria-hidden="true">
+          <svg viewBox="0 0 240 280" fill="none">
+            <path d="M84 36 C78 110 76 196 86 248 L154 248 C164 196 162 110 156 36 L142 46 L142 232 L98 232 L98 46 Z" fill="rgba(255,255,255,0.14)" stroke="rgba(147,197,253,0.75)" stroke-width="2.5" />
+            <rect x="98" y="42" width="44" height="190" rx="4" fill="rgba(15,23,42,0.88)" />
+            <path d="M98 48 L103 224 M142 48 L137 224" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" />
+            <circle cx="120" cy="204" r="4" fill="#38bdf8" />
+          </svg>
         </div>
-        <div class="Split height">
-           <h1>Xbox Series X</h1>
-           <a href="#" class="btn">Buy Now</a>
+        <div class="content">
+          <span class="kicker">SONY INTERACTIVE</span>
+          <h1>PlayStation 5</h1>
+          <p class="tagline">DualSense haptics, ultra-fast SSD, and iconic exclusives.</p>
+          <p class="price">₹54,990</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--ps" data-console="ps5">Explore PS5</button>
+            <button type="button" class="btn btn--ghost" data-vote="ps5">Vote ♥ <span id="votes-ps5">0</span></button>
+          </div>
         </div>
+      </section>
+
+      <!-- Center VS emblem -->
+      <div class="vs-badge" aria-hidden="true">VS</div>
+
+      <!-- Right: Xbox Series X -->
+      <section class="split right" id="split-right" aria-label="Xbox Series X">
+        <div class="bg-art" aria-hidden="true">
+          <svg viewBox="0 0 240 280" fill="none">
+            <rect x="78" y="42" width="84" height="202" rx="8" fill="rgba(10,16,12,0.88)" stroke="rgba(74,222,128,0.7)" stroke-width="2.5" />
+            <ellipse cx="120" cy="48" rx="40" ry="10" fill="#052e16" stroke="#22c55e" stroke-width="2" />
+            <circle cx="120" cy="48" r="18" fill="rgba(34,197,94,0.28)" />
+            <rect x="92" y="138" width="4" height="74" rx="2" fill="#22c55e" fill-opacity="0.7" />
+            <circle cx="96" cy="76" r="5" fill="#4ade80" />
+          </svg>
+        </div>
+        <div class="content">
+          <span class="kicker">MICROSOFT GAMING</span>
+          <h1>Xbox Series X</h1>
+          <p class="tagline">12 teraflops of raw power with Game Pass Ultimate.</p>
+          <p class="price">₹55,990</p>
+          <div class="btn-row">
+            <button type="button" class="btn btn--xbox" data-console="xbox">Explore Xbox</button>
+            <button type="button" class="btn btn--ghost" data-vote="xbox">Vote ♥ <span id="votes-xbox">0</span></button>
+          </div>
+        </div>
+      </section>
     </div>
-    <script src="script.js"></script>
-</body>
+
+    <!-- Specs / Demo Buy Modal -->
+    <div id="spec-modal" class="modal-backdrop" role="dialog" aria-modal="true" hidden>
+      <div class="modal-card">
+        <button id="modal-close" type="button" class="close-btn" aria-label="Close">×</button>
+        <span id="modal-kicker" class="kicker">CONSOLE SPECS</span>
+        <h2 id="modal-title">PlayStation 5</h2>
+        <p id="modal-price" class="modal-price">₹54,990</p>
+        <ul id="modal-specs" class="spec-list"></ul>
+        <button id="modal-buy" type="button" class="btn btn--ps">Reserve Demo Unit</button>
+        <p id="modal-msg" class="modal-msg" hidden></p>
+      </div>
+    </div>
+
+    <script src="./script.js?v=2"></script>
+  </body>
 </html>
